@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>НейрON — Подготовка к школе, каллиграфия, чтение, скорочтение и ментальная арифметика онлайн</title>
+    <meta name="description" content="Онлайн-школа детского интеллекта «НейрON» педагога Яны Чеснаковой: подготовка к школе, каллиграфия, обучение чтению с нуля, супер память, скорочтение и ментальная арифметика для детей 4–14 лет. Первый пробный урок бесплатно.">
+    <meta name="keywords" content="подготовка к школе онлайн, каллиграфия для детей, обучение чтению с нуля, супер память для детей, скорочтение онлайн, ментальная арифметика, онлайн-школа НейрON, Яна Чеснакова">
+    <meta name="robots" content="index, follow">
+    <link rel="stylesheet" href="style.css">
+    <!-- Встроенная SQLite SQL-библиотека (можно положить sql-wasm.js и sql-wasm.wasm локально в папку сайта) -->
+    
+</head>
+<body>
+    <!-- Яркие световые пятна на фоне -->
+    <div class="cobalt-light-spots" aria-hidden="true">
+        <span class="light-spot spot-1"></span>
+        <span class="light-spot spot-2"></span>
+        <span class="light-spot spot-3"></span>
+    </div>
+
+    <!-- Светящиеся нейронные связи -->
+    <svg class="neural-network-bg" viewBox="0 0 1440 900" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+            <linearGradient id="neuroBlue" x1="0" y1="0" x2="1440" y2="900" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.72"/>
+                <stop offset="50%" stop-color="#818CF8" stop-opacity="0.55"/>
+                <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.72"/>
+            </linearGradient>
+            <linearGradient id="neuroWarm" x1="1440" y1="0" x2="0" y2="900" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#F472B6" stop-opacity="0.6"/>
+                <stop offset="50%" stop-color="#C084FC" stop-opacity="0.5"/>
+                <stop offset="100%" stop-color="#FDE047" stop-opacity="0.55"/>
+            </linearGradient>
+        </defs>
+        <path d="M-40 90 Q 130 160 205 280 T 340 490 T 170 760 T -30 890" stroke="url(#neuroBlue)" stroke-width="2.2"/>
+        <path d="M-20 240 Q 160 220 275 130 T 460 40" stroke="url(#neuroWarm)" stroke-width="1.8"/>
+        <path d="M30 50 L 205 280 L 95 430 L 340 490 L 250 670 L 170 760" stroke="url(#neuroBlue)" stroke-width="1.5" stroke-dasharray="6 6"/>
+        <circle cx="205" cy="280" r="5.5" fill="#7DD3FC"/>
+        <circle cx="275" cy="130" r="4.5" fill="#F472B6"/>
+        <circle cx="95" cy="430" r="5" fill="#A5B4FC"/>
+        <circle cx="340" cy="490" r="6" fill="#38BDF8"/>
+        <circle cx="170" cy="760" r="5" fill="#FDE047"/>
+
+        <path d="M1480 90 Q 1300 160 1230 280 T 1100 490 T 1270 760 T 1470 890" stroke="url(#neuroBlue)" stroke-width="2.2"/>
+        <path d="M1460 240 Q 1280 220 1165 130 T 980 40" stroke="url(#neuroWarm)" stroke-width="1.8"/>
+        <path d="M1410 50 L 1230 280 L 1345 430 L 1100 490 L 1190 670 L 1270 760" stroke="url(#neuroBlue)" stroke-width="1.5" stroke-dasharray="6 6"/>
+        <circle cx="1230" cy="280" r="5.5" fill="#7DD3FC"/>
+        <circle cx="1165" cy="130" r="4.5" fill="#FDE047"/>
+        <circle cx="1345" cy="430" r="5" fill="#F472B6"/>
+        <circle cx="1100" cy="490" r="6" fill="#38BDF8"/>
+        <circle cx="1270" cy="760" r="5" fill="#C084FC"/>
+    </svg>
+    <!-- Яркие буквы и цифры по краям -->
+    <div class="bg-letters" aria-hidden="true">
+        <span class="bl bl-cyan" style="top:8%;left:1.5%">А</span><span class="bl bl-yellow" style="top:14%;left:6.5%">7</span>
+        <span class="bl bl-purple" style="top:21%;left:2.2%">Б</span><span class="bl bl-pink" style="top:28%;left:7.5%">3</span>
+        <span class="bl bl-cyan" style="top:36%;left:1.8%">В</span><span class="bl bl-yellow" style="top:44%;left:6.8%">9</span>
+        <span class="bl bl-pink" style="top:52%;left:2.4%">Г</span><span class="bl bl-purple" style="top:60%;left:7.6%">5</span>
+        <span class="bl bl-cyan" style="top:68%;left:1.7%">Д</span><span class="bl bl-yellow" style="top:76%;left:6.8%">2</span>
+        <span class="bl bl-purple" style="top:84%;left:2.3%">Е</span><span class="bl bl-pink" style="top:91%;left:7.2%">8</span>
+
+        <span class="bl bl-yellow" style="top:9%;right:2%">4</span><span class="bl bl-cyan" style="top:15%;right:6.8%">Н</span>
+        <span class="bl bl-pink" style="top:22%;right:2.4%">8</span><span class="bl bl-purple" style="top:29%;right:7.6%">Я</span>
+        <span class="bl bl-cyan" style="top:37%;right:1.8%">6</span><span class="bl bl-yellow" style="top:45%;right:6.8%">М</span>
+        <span class="bl bl-purple" style="top:53%;right:2.5%">1</span><span class="bl bl-pink" style="top:61%;right:7.8%">Э</span>
+        <span class="bl bl-yellow" style="top:69%;right:1.9%">5</span><span class="bl bl-cyan" style="top:77%;right:7%">К</span>
+        <span class="bl bl-pink" style="top:85%;right:2.3%">9</span><span class="bl bl-purple" style="top:92%;right:7.4%">Р</span>
+    </div>
+
+    <!-- Навигационная панель -->
+    <header class="site-header">
+        <div class="container">
+            <div class="nav-capsule">
+                <a href="#home" class="brand-mini" data-page="home">
+                    <img src="logo.png" alt="НейрON" data-img-key="logo">
+                    <span>Нейр<strong>ON</strong></span>
+                </a>
+                <nav class="main-nav" id="mainNav" aria-label="Навигация">
+                    <a href="#home" class="nav-link active" data-page="home">Главная</a>
+                    <a href="#about" class="nav-link" data-page="about">О нас</a>
+                    <a href="#articles" class="nav-link" data-page="articles">Статьи</a>
+                    <a href="#useful" class="nav-link" data-page="useful">Полезное</a>
+                    <a href="#reviews" class="nav-link" data-page="reviews">Отзывы</a>
+                    <a href="#partnership" class="nav-link" data-page="partnership">Партнёрство</a>
+                    <a href="#contacts" class="nav-link" data-page="contacts">Контакты</a>
+                </nav>
+                <div class="header-right">
+                    <button type="button" class="burger-btn" id="burgerBtn" aria-label="Меню"><span></span><span></span><span></span></button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="site-main">
+        <!-- СТРАНИЦА 1: ГЛАВНАЯ (Программы -> Отзывы -> Актуальные новости -> Контакты) -->
+        <section id="page-home" class="page-view active">
+            <div class="container">
+                <div class="hero-centered-layout">
+                    <div class="hero-center-logo-wrap">
+                        <img src="logo.png" alt="НейрON" class="hero-big-center-logo" data-img-key="logo">
+                    </div>
+
+                    <div class="hero-brand-badge">
+                        <span>Онлайн-школа детского интеллекта</span>
+                    </div>
+
+                    <h1 data-edit-key="heroTitle">Включаем потенциал детского интеллекта</h1>
+                    <p class="hero-desc" data-edit-key="heroSubtitle">
+                        Увлекательные онлайн-занятия для детей 4–14 лет: развиваем внимание, память, речь и любовь к учёбе.
+                    </p>
+
+                    <button type="button" class="btn btn-cobalt-cta" data-book-open="Бесплатное пробное занятие" data-edit-key="heroBtnText">
+                        Записаться на бесплатное занятие
+                    </button>
+
+                    <div class="compact-pills-grid">
+                        <button type="button" class="iridescent-pill" data-program-open="school"><span class="p-ico">🎓</span><span>Подготовка к школе</span></button>
+                        <button type="button" class="iridescent-pill" data-program-open="calligraphy"><span class="p-ico">✒️</span><span>Каллиграфия</span></button>
+                        <button type="button" class="iridescent-pill" data-program-open="reading"><span class="p-ico">📖</span><span>Обучение чтению</span></button>
+                        <button type="button" class="iridescent-pill" data-program-open="memory"><span class="p-ico">🧠</span><span>Супер память</span></button>
+                        <button type="button" class="iridescent-pill" data-program-open="speedreading"><span class="p-ico">📘</span><span>Скорочтение</span></button>
+                        <button type="button" class="iridescent-pill" data-program-open="mental"><span class="p-ico">🧮</span><span>Ментальная арифметика</span></button>
+                    </div>
+
+                    <div class="hero-mini-stats">
+                        <div class="m-stat"><strong>4–14</strong><span>лет возраст</span></div>
+                        <div class="m-stat"><strong>0 ₽</strong><span>первый урок</span></div>
+                        <div class="m-stat"><strong>1 300+</strong><span>семей в ВК</span></div>
+                    </div>
+
+                    <!-- Компактный аккуратный баннер ВК -->
+                    <a href="https://vk.com" target="_blank" rel="noopener" class="vk-compact-banner" aria-label="Перейти в группу ВКонтакте НейрON">
+                        <div class="vk-cb-left">
+                            <img src="logo.png" alt="НейрON" class="vk-logo-circle" data-img-key="logo">
+                            <div>
+                                <strong>НейрON ВКонтакте <span class="vk-chip">5,0 ★</span></strong>
+                                <span>Бесплатные нейроигры и новости школы</span>
+                            </div>
+                        </div>
+                        <span class="vk-cb-btn">В группу ВК ↗</span>
+                    </a>
+                </div>
+                <!-- 1. ПРОГРАММЫ НА ГЛАВНОЙ -->
+                <div class="section-block">
+                    <div class="section-head-row">
+                        <h2>Наши <span class="text-cyan-glow">программы</span></h2>
+                        <span class="section-hint">Нажмите на направление — откроется описание и цены</span>
+                    </div>
+                    <div class="grid-3">
+                        <article class="cobalt-card program-click-card" data-program-open="school" tabindex="0" role="button">
+                            <div class="card-top-flex"><div class="card-emoji">🎓</div><span class="card-more-arrow">Подробнее →</span></div>
+                            <h3 data-edit-key="dir1Title">Подготовка к школе</h3>
+                            <p data-edit-key="dir1Desc">Формируем логику, внимание, усидчивость и уверенность перед 1 классом.</p>
+                        </article>
+                        <article class="cobalt-card program-click-card" data-program-open="calligraphy" tabindex="0" role="button">
+                            <div class="card-top-flex"><div class="card-emoji">✒️</div><span class="card-more-arrow">Подробнее →</span></div>
+                            <h3 data-edit-key="dir2Title">Каллиграфия</h3>
+                            <p data-edit-key="dir2Desc">Красивый, ровный почерк и правильный захват ручки без усталости.</p>
+                        </article>
+                        <article class="cobalt-card program-click-card" data-program-open="reading" tabindex="0" role="button">
+                            <div class="card-top-flex"><div class="card-emoji">📖</div><span class="card-more-arrow">Подробнее →</span></div>
+                            <h3 data-edit-key="dir3Title">Обучение чтению</h3>
+                            <p data-edit-key="dir3Desc">От первых букв до плавного осознанного чтения через добрые нейроигры.</p>
+                        </article>
+                        <article class="cobalt-card program-click-card" data-program-open="memory" tabindex="0" role="button">
+                            <div class="card-top-flex"><div class="card-emoji">🧠</div><span class="card-more-arrow">Подробнее →</span></div>
+                            <h3 data-edit-key="dir4Title">Супер память</h3>
+                            <p data-edit-key="dir4Desc">Учим легко запоминать стихи, правила и иностранные слова надолго.</p>
+                        </article>
+                        <article class="cobalt-card program-click-card" data-program-open="speedreading" tabindex="0" role="button">
+                            <div class="card-top-flex"><div class="card-emoji">🚀</div><span class="card-more-arrow">Подробнее →</span></div>
+                            <h3 data-edit-key="dir5Title">Скорочтение</h3>
+                            <p data-edit-key="dir5Desc">Увеличиваем скорость чтения и глубокое понимание текста.</p>
+                        </article>
+                        <article class="cobalt-card program-click-card" data-program-open="mental" tabindex="0" role="button">
+                            <div class="card-top-flex"><div class="card-emoji">🧮</div><span class="card-more-arrow">Подробнее →</span></div>
+                            <h3 data-edit-key="dir6Title">Ментальная арифметика</h3>
+                            <p data-edit-key="dir6Desc">Быстрый устный счёт и синхронная работа обоих полушарий мозга.</p>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- 2. ОТЗЫВЫ РОДИТЕЛЕЙ НА ГЛАВНОЙ -->
+                <div class="section-block">
+                    <div class="section-head-row">
+                        <h2>Отзывы <span class="text-cyan-glow">родителей</span></h2>
+                        <a href="#reviews" class="pill-link" data-page="reviews">Все отзывы →</a>
+                    </div>
+                    <div class="grid-2" id="homeReviewsGrid"></div>
+                </div>
+
+                <!-- 3. АКТУАЛЬНЫЕ НОВОСТИ НА ГЛАВНОЙ -->
+                <div class="section-block">
+                    <div class="section-head-row">
+                        <h2>Актуальные <span class="text-purple-glow">новости</span></h2>
+                        <a href="#articles" class="pill-link" data-page="articles">Все статьи →</a>
+                    </div>
+                    <div class="grid-3" id="homeArticlesGrid"></div>
+                </div>
+
+                <!-- 4. КОНТАКТЫ И ЗАПИСЬ НА ГЛАВНОЙ -->
+                <div class="section-block" style="margin-bottom: 10px;">
+                    <div class="section-head-row">
+                        <h2>Контакты и <span class="text-cyan-glow">запись на урок</span></h2>
+                        <a href="#contacts" class="pill-link" data-page="contacts">Раздел контактов →</a>
+                    </div>
+                    <div class="grid-2">
+                        <div class="cobalt-card card-space">
+                            <div>
+                                <div class="card-emoji">💙</div>
+                                <h3>Сообщество ВКонтакте</h3>
+                                <p data-edit-key="contactInfo">НЕЙРОН | Подготовка к школе | каллиграфия | чтение — 1,3К подписчиков</p>
+                                <div class="contact-details-list">
+                                    <span>🕒 Онлайн-занятия 2 раза в неделю по 45 минут</span>
+                                    <span>🎁 Первое диагностическое занятие — бесплатно (0 ₽)</span>
+                                    <span>✨ Скидка 20% на первый пробный месяц обучения</span>
+                                </div>
+                            </div>
+                            <div class="messenger-links-row">
+                                <a href="https://vk.com" target="_blank" rel="noopener" class="btn btn-pill-cyan">ВКонтакте ↗</a>
+                                <button type="button" class="btn btn-cobalt-cta" data-book-open="Консультация с главной">Выбрать мессенджер</button>
+                            </div>
+                        </div>
+
+                        <div class="cobalt-card">
+                            <h3>Быстрая заявка на урок</h3>
+                            <p class="form-note">Оставьте имя и телефон — заявка надёжно сохранится в SQL-базе школы, и педагог свяжется с вами.</p>
+                            <form class="sql-lead-form" data-source="Главная страница">
+                                <div class="form-field"><label>Ваше имя</label><input type="text" name="leadName" placeholder="Как к вам обращаться" required></div>
+                                <div class="form-field"><label>Телефон или мессенджер</label><input type="text" name="leadPhone" placeholder="+7... или @username" required></div>
+                                <div class="form-field"><label>Возраст ребёнка и курс</label><input type="text" name="leadNote" placeholder="Например: 6 лет, подготовка к школе"></div>
+                                <button type="submit" class="btn btn-cobalt-cta full-width">Отправить заявку</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ОТДЕЛЬНАЯ СТРАНИЦА ПРОГРАММЫ: ОПИСАНИЕ И ЦЕНЫ -->
+        <section id="page-program" class="page-view">
+            <div class="container">
+                <div class="program-top-nav">
+                    <button type="button" class="pill-link" data-page="home">← На главную</button>
+                    <div class="program-switcher-pills">
+                        <button type="button" class="prog-sw-btn" data-program-open="school">🎓 Подготовка к школе</button>
+                        <button type="button" class="prog-sw-btn" data-program-open="calligraphy">✒️ Каллиграфия</button>
+                        <button type="button" class="prog-sw-btn" data-program-open="reading">📖 Чтение</button>
+                        <button type="button" class="prog-sw-btn" data-program-open="memory">🧠 Супер память</button>
+                        <button type="button" class="prog-sw-btn" data-program-open="speedreading">📘 Скорочтение</button>
+                        <button type="button" class="prog-sw-btn" data-program-open="mental">🧮 Ментальная арифметика</button>
+                    </div>
+                </div>
+
+                <div class="cobalt-card program-hero-detail">
+                    <div class="prog-detail-header">
+                        <div class="prog-detail-emoji" id="progDetailEmoji">✒️</div>
+                        <div>
+                            <span class="mini-tag" id="progDetailAge">Возраст: 6–13 лет</span>
+                            <h1 id="progDetailTitle">Каллиграфия</h1>
+                        </div>
+                    </div>
+                    <p class="prog-detail-lead" id="progDetailLead"></p>
+
+                    <div class="grid-2">
+                        <div class="prog-info-box">
+                            <h3>Что это и чему научится ребёнок</h3>
+                            <ul class="prog-check-list" id="progDetailOutcomes"></ul>
+                        </div>
+                        <div class="prog-info-box">
+                            <h3>Как проходят занятия</h3>
+                            <ul class="prog-check-list" id="progDetailFormat"></ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-block" style="margin-top: 24px;">
+                    <div class="section-head-row">
+                        <h2>Форматы и <span class="text-cyan-glow">цены</span></h2>
+                        <span class="section-hint">Первый диагностический урок — 0 ₽</span>
+                    </div>
+                    <div class="grid-3" id="progPricingGrid"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ОТДЕЛЬНАЯ СТРАНИЦА ДЛЯ КАЖДОЙ СТАТЬИ (#article-...) -->
+        <section id="page-article-single" class="page-view">
+            <div class="container">
+                <div class="program-top-nav">
+                    <button type="button" class="pill-link" data-page="articles">← Ко всем статьям</button>
+                    <button type="button" class="pill-link" data-page="home">На главную</button>
+                </div>
+                <article class="cobalt-card single-article-card" id="singleArticleContainer"></article>
+            </div>
+        </section>
+
+        <!-- ОТДЕЛЬНАЯ СТРАНИЦА ДЛЯ КАЖДОГО ПОЛЕЗНОГО МАТЕРИАЛА (#useful-...) -->
+        <section id="page-useful-single" class="page-view">
+            <div class="container">
+                <div class="program-top-nav">
+                    <button type="button" class="pill-link" data-page="useful">← Ко всем материалам</button>
+                    <button type="button" class="pill-link" data-page="home">На главную</button>
+                </div>
+                <article class="cobalt-card single-article-card" id="singleUsefulContainer"></article>
+            </div>
+        </section>
+        <!-- СТРАНИЦА 2: О НАС (ТОЧНЫЙ ТЕКСТ ЯНЫ ЧЕСНАКОВОЙ) -->
+        <section id="page-about" class="page-view">
+            <div class="container">
+                <div class="about-article-wrapper">
+                    <div class="cobalt-card about-story-block">
+                        <h1 data-edit-key="aboutTitle">Меня зовут Яна Чеснакова</h1>
+                        <p class="about-lead-text">
+                            Я педагог и создатель сообщества «НейрON». У меня высшее педагогическое образование ЮУрГГПУ по специальности «Преподаватель истории и обществознания».
+                        </p>
+
+                        <div class="about-media-row">
+                            <figure class="about-photo-card">
+                                <img src="yana-1.jpg" alt="Начало педагогического пути" data-img-key="aboutPhoto1">
+                                <figcaption>Начало педагогического пути</figcaption>
+                            </figure>
+                            <div class="about-paragraphs">
+                                <p>
+                                    Пять лет я преподавала в лицее — была учителем истории и обществознания, классным руководителем и педагогом-организатором. В этих ролях я видела разные стороны работы с детьми: объяснять сложное, поддерживать класс, вовлекать ребят в общие дела. Для меня школа была не только уроками и учебниками, но и отношениями, интересами, настроением и маленькими победами каждого ребёнка.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="about-media-row">
+                            <figure class="about-photo-card">
+                                <img src="yana-2.jpg" alt="Мое последнее 1 сентября в лицее" data-img-key="aboutPhoto2">
+                                <figcaption>Мое последнее 1 сентября в лицее</figcaption>
+                            </figure>
+                            <div class="about-paragraphs">
+                                <p>
+                                    Этот опыт я переношу в занятия сегодня. Работая с дошкольниками и младшими школьниками онлайн, я стараюсь не просто пройти материал, а найти контакт, понять, что заинтересует ребёнка, подобрать подходящий темп и формат. Опыт классного руководителя помогает мне внимательнее относиться к особенностям детей, а опыт педагога-организатора — придумывать задания и игры, которые помогают им включаться в работу.
+                                </p>
+                                <p>
+                                    После лицея я перешла в детский центр. Там я освоила ментальную арифметику и скорочтение, позже прошла обучение по подготовке к школе и обучению чтению. С 2019 года я занимаюсь с детьми, а с 2024 года веду занятия только онлайн.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="about-media-row">
+                            <figure class="about-photo-card">
+                                <img src="yana-3.jpg" alt="Награждение детей по итогам года в детском центре" data-img-key="aboutPhoto3">
+                                <figcaption>Награждение детей по итогам года в детском центре</figcaption>
+                            </figure>
+                            <div class="about-paragraphs">
+                                <p>
+                                    Мой путь в педагогике начался с интереса к тому, как дети учатся и что помогает им почувствовать: «У меня получается». Поэтому на занятиях для меня важны не только задания и правильные ответы. Важно, чтобы ребёнок понимал, что делает, мог задавать вопросы, пробовать и не боялся ошибиться.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cobalt-card about-story-block">
+                        <h2>Почему я выбрала онлайн-формат</h2>
+                        <p>
+                            Дополнительные занятия должны помогать семье, а не превращаться в ещё одну сложную поездку. Онлайн-урок можно провести дома или в другом удобном месте, если ребёнку там комфортно заниматься. Это особенно выручает, когда расписание меняется, ребёнок бывает с мамой на работе или семье трудно регулярно ездить на занятия.
+                        </p>
+                        <p>
+                            При этом онлайн-занятие — не просмотр видео и не время перед экраном без участия педагога. Мы общаемся: ребёнок отвечает, рассуждает, выполняет задания и играет. Я вижу, как он справляется, и могу менять ход урока, если ему нужно больше времени, другой пример или небольшая пауза.
+                        </p>
+
+                        <div class="about-media-row">
+                            <figure class="about-photo-card">
+                                <img src="yana-4.jpg" alt="Занятие английским у девчонок" data-img-key="aboutPhoto4">
+                                <figcaption>Занятие английским у девчонок</figcaption>
+                            </figure>
+                            <div class="about-paragraphs">
+                                <p>
+                                    Я знаю онлайн-формат и как педагог, и как мама. У меня две дочери, им скоро шесть; мы начали заниматься с ними, когда им было четыре. А их опыт онлайн-занятий связан с английским. Я понимаю, как родителям важно, чтобы ребёнку было интересно, а занятия не становились поводом для переживаний. Ещё понимаю, что в загруженном расписании особенно ценны понятный план и возможность заниматься без дороги. На своих занятиях я чередую задания, игры и общение, слежу за реакцией ребёнка и при необходимости меняю темп. Мне важно, чтобы онлайн-урок был живым и посильным для ребёнка.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cobalt-card about-story-block">
+                        <h2>Какие онлайн-занятия для детей я провожу</h2>
+                        <ul class="about-directions-list">
+                            <li><strong>Подготовка к школе.</strong> Занимаемся грамотой, математикой и окружающим миром, осваиваем навыки, которые помогут ребёнку увереннее перейти к школьному обучению.</li>
+                            <li><strong>Каллиграфия для детей.</strong> Учимся писать аккуратно и разборчиво, следить за формой и расположением букв, тренируем руку и внимание.</li>
+                            <li><strong>Обучение чтению с нуля.</strong> Знакомимся с буквами и звуками, учимся соединять их в слоги и слова, постепенно переходим к предложениям и текстам.</li>
+                            <li><strong>Скорочтение для детей.</strong> Развиваем темп чтения вместе с пониманием прочитанного и вниманием к тексту.</li>
+                            <li><strong>Развитие внимания и памяти с 4 лет.</strong> Выполняем задания и игры, которые помогают учиться замечать детали, сосредотачиваться и запоминать.</li>
+                            <li><strong>Ментальная арифметика онлайн.</strong> Учимся считать на абакусе и в уме, тренируем концентрацию и последовательность действий.</li>
+                        </ul>
+                    </div>
+
+                    <div class="cobalt-card about-story-block">
+                        <h2>Как проходят занятия</h2>
+                        <p>
+                            Каждый урок длится 45 минут. Обычно сначала мы выполняем короткое задание на внимание, а затем переходим к основному направлению. Чередуем работу в тетради, задания на экране и обучающие игры. На ментальной арифметике используем учебную платформу.
+                        </p>
+                        <p>
+                            Если ребёнок устал, мы можем подвигаться, потанцевать, сделать пальчиковую гимнастику, сменить задание или ненадолго поговорить. Я не тороплю детей и не ругаю за ошибки. Вместо того чтобы сразу дать ответ, задаю вопросы и помогаю ребёнку самому найти решение.
+                        </p>
+                        <p>
+                            Занятия проходят индивидуально или в мини-группе до трёх детей. Родители могут присутствовать, если им так спокойнее. Домашние задания помогают закрепить материал; их объём можно обсудить и при необходимости уменьшить.
+                        </p>
+                        <p>
+                            Занимаемся два раза в неделю. Абонемент рассчитан на один месяц и включает восемь занятий.
+                        </p>
+
+                        <h2 style="margin-top: 12px;">Если пока непонятно, какое направление выбрать</h2>
+                        <p>
+                            Не обязательно заранее решать, нужны ли ребёнку обучение чтению, подготовка к школе или развитие внимания. Начать можно с бесплатного пробного урока.
+                        </p>
+                        <p>
+                            Если вы уже выбрали курс, пробное занятие пройдёт по этому направлению. Если пока сомневаетесь, проведём общее занятие: я посмотрю, что ребёнку уже удаётся и как он взаимодействует с заданиями. После мы обсудим мои наблюдения, ваши вопросы и подходящий вариант.
+                        </p>
+
+                        <div style="margin-top: 10px;">
+                            <button type="button" class="btn btn-cobalt-cta" data-book-open="Бесплатный пробный урок (О нас)">Записаться на бесплатный пробный урок</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- СТРАНИЦА 3: СТАТЬИ -->
+        <section id="page-articles" class="page-view">
+            <div class="container">
+                <div class="page-title-block">
+                    <span class="mini-tag">Актуальная информация</span>
+                    <h1>Статьи и новости <span class="text-purple-glow">НейрON</span></h1>
+                    <p>Нажмите «Подробнее» на любой карточке, чтобы открыть полный текст статьи с фото или видео и ссылкой на группу ВКонтакте.</p>
+                </div>
+                <div class="grid-3" id="allArticlesGrid"></div>
+            </div>
+        </section>
+
+        <!-- СТРАНИЦА 4: ПОЛЕЗНОЕ -->
+        <section id="page-useful" class="page-view">
+            <div class="container">
+                <div class="page-title-block">
+                    <span class="mini-tag">Материалы для родителей и детей</span>
+                    <h1>Полезное: <span class="text-cyan-glow">материалы и файлы</span></h1>
+                    <p>Нажмите «Подробнее», чтобы прочитать материал полностью, посмотреть фото или видео и скачать прикреплённые файлы.</p>
+                </div>
+                <div class="grid-2" id="usefulMaterialsGrid"></div>
+            </div>
+        </section>
+
+        <!-- СТРАНИЦА 5: ОТЗЫВЫ -->
+        <section id="page-reviews" class="page-view">
+            <div class="container">
+                <div class="page-title-block">
+                    <span class="mini-tag" id="reviewsRatingBadge">Рейтинг 5,0 ★ • Проверенные отзывы</span>
+                    <h1>Отзывы родителей о <span class="text-cyan-glow">НейрON</span></h1>
+                    <p>Реальные отзывы родителей из нашего сообщества ВКонтакте и результаты учеников.</p>
+                </div>
+                <div class="grid-2" id="reviewsContainer"></div>
+                <div class="reviews-load-more-wrap" id="reviewsLoadMoreWrap" style="display: none;">
+                    <button type="button" class="btn btn-pill-cyan" id="loadMoreReviewsBtn">Показать ещё отзывы ↓</button>
+                </div>
+            </div>
+        </section>
+        <!-- СТРАНИЦА 6: ПАРТНЁРСТВО -->
+        <section id="page-partnership" class="page-view">
+            <div class="container">
+                <div class="page-title-block">
+                    <span class="mini-tag">Сотрудничество</span>
+                    <h1 data-edit-key="partnerTitle">Партнёрство с «НейрON»</h1>
+                    <p data-edit-key="partnerLead">Открыты к совместным проектам с детскими садами, школами, педагогами и семейными брендами.</p>
+                </div>
+                <div class="grid-3">
+                    <article class="cobalt-card card-space">
+                        <div>
+                            <div class="card-emoji">🏫</div>
+                            <h3 data-edit-key="p1Title">Детским садам и школам</h3>
+                            <p data-edit-key="p1Desc">Проводим онлайн-интенсивы, диагностику готовности к школе и полезные вебинары для родителей.</p>
+                        </div>
+                        <button type="button" class="btn btn-pill-cyan full-width" data-book-open="Партнёрство: Детский сад / Школа">Обсудить проект</button>
+                    </article>
+
+                    <article class="cobalt-card card-space">
+                        <div>
+                            <div class="card-emoji">🤝</div>
+                            <h3 data-edit-key="p2Title">Педагогам и логопедам</h3>
+                            <p data-edit-key="p2Desc">Совместные прямые эфиры в ВК, марафоны по чтению и нейроразвитию, обмен учениками.</p>
+                        </div>
+                        <button type="button" class="btn btn-cobalt-cta full-width" data-book-open="Партнёрство: Педагог / Эксперт">Стать партнёром</button>
+                    </article>
+
+                    <article class="cobalt-card card-space">
+                        <div>
+                            <div class="card-emoji">🎁</div>
+                            <h3 data-edit-key="p3Title">Детским брендам</h3>
+                            <p data-edit-key="p3Desc">Коллаборации с издательствами, авторами развивающих игр и семейными студиями.</p>
+                        </div>
+                        <button type="button" class="btn btn-pill-cyan full-width" data-book-open="Партнёрство: Детский бренд">Предложить идею</button>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- СТРАНИЦА 7: КОНТАКТЫ -->
+        <section id="page-contacts" class="page-view">
+            <div class="container">
+                <div class="page-title-block">
+                    <span class="mini-tag">Всегда на связи</span>
+                    <h1>Контакты <span class="text-cyan-glow">НейрON</span></h1>
+                    <p>Выберите удобный мессенджер (ВК, MAX, Telegram) или оставьте заявку на бесплатное занятие.</p>
+                </div>
+                <div class="grid-2">
+                    <div class="cobalt-card card-space">
+                        <div>
+                            <div class="card-emoji">💙</div>
+                            <h3>Сообщество ВКонтакте и мессенджеры</h3>
+                            <p data-edit-key="contactInfo">НЕЙРОН | Подготовка к школе | каллиграфия | чтение — 1,3К подписчиков</p>
+                            <div class="contact-details-list">
+                                <span>🕒 Онлайн-занятия 2 раза в неделю по 45 минут</span>
+                                <span>🎁 Первая диагностика и пробный урок — бесплатно</span>
+                            </div>
+                        </div>
+                        <div class="messenger-links-row">
+                            <a href="https://vk.com" target="_blank" rel="noopener" class="btn btn-pill-cyan">ВК ↗</a>
+                            <a href="https://max.ru" target="_blank" rel="noopener" class="btn btn-pill-cyan" data-messenger-link="max">MAX ↗</a>
+                            <a href="https://t.me" target="_blank" rel="noopener" class="btn btn-pill-cyan" data-messenger-link="tg">Telegram ↗</a>
+                        </div>
+                    </div>
+                    <div class="cobalt-card">
+                        <h3>Форма заявки</h3>
+                        <form class="sql-lead-form" data-source="Страница Контакты">
+                            <div class="form-field"><label>Ваше имя</label><input type="text" name="leadName" placeholder="Как к вам обращаться" required></div>
+                            <div class="form-field"><label>Телефон или ник в мессенджере</label><input type="text" name="leadPhone" placeholder="+7... или @username" required></div>
+                            <div class="form-field"><label>Возраст ребёнка и направление</label><textarea name="leadNote" rows="3" placeholder="Например: 6 лет, подготовка к школе" required></textarea></div>
+                            <button type="submit" class="btn btn-cobalt-cta full-width">Отправить заявку</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Футер со скрытым входом в надписи «Защищено» -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <a href="#home" class="brand-mini" data-page="home">
+                <img src="logo.png" alt="НейрON" data-img-key="logo">
+                <span>Нейр<strong>ON</strong></span>
+            </a>
+            <p class="footer-copy">
+                © 2026 НейрON — Включаем потенциал детского интеллекта •
+                <span id="secretAdminTrigger" class="footer-shield-link" title="Управление">Защищено</span>
+            </p>
+            <div class="footer-links">
+                <a href="#about" data-page="about">О нас</a>
+                <a href="#articles" data-page="articles">Статьи</a>
+                <a href="#useful" data-page="useful">Полезное</a>
+                <a href="#reviews" data-page="reviews">Отзывы</a>
+                <a href="#contacts" data-page="contacts">Контакты</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- МОДАЛЬНОЕ ОКНО ЗАПИСИ: ВЫБОР (ВК / MAX / TELEGRAM / ЗАЯВКА НА САЙТЕ) -->
+    <div class="modal-backdrop" id="modalBackdrop" aria-hidden="true">
+        <div class="modal-window">
+            <button type="button" class="modal-close" id="modalClose" aria-label="Закрыть">&times;</button>
+            <h3 id="modalTitle">Записаться на занятие</h3>
+            <p class="form-note">Выберите удобный мессенджер для быстрой связи или оставьте заявку на сайте:</p>
+
+            <div class="booking-messengers-grid">
+                <a href="https://vk.com" target="_blank" rel="noopener" class="msg-choice-btn msg-vk">
+                    <span>💙 ВКонтакте</span><small>Написать в группу</small>
+                </a>
+                <a href="https://max.ru" target="_blank" rel="noopener" class="msg-choice-btn msg-max" data-messenger-link="max">
+                    <span>💬 MAX</span><small>Написать в MAX</small>
+                </a>
+                <a href="https://t.me" target="_blank" rel="noopener" class="msg-choice-btn msg-tg" data-messenger-link="tg">
+                    <span>✈️ Telegram</span><small>Написать в ТГ</small>
+                </a>
+            </div>
+
+            <div class="modal-or-divider"><span>или оставьте заявку на сайте</span></div>
+
+            <form class="sql-lead-form" id="modalLeadForm" data-source="Окно записи">
+                <input type="hidden" name="leadNote" id="modalSubject" value="Бесплатное занятие">
+                <div class="form-field">
+                    <label for="modalName">Ваше имя</label>
+                    <input type="text" id="modalName" name="leadName" placeholder="Введите имя" required>
+                </div>
+                <div class="form-field">
+                    <label for="modalContact">Номер телефона</label>
+                    <input type="text" id="modalContact" name="leadPhone" placeholder="+7 (___) ___-__-__" required>
+                </div>
+                <button type="submit" class="btn btn-cobalt-cta full-width">Оставить заявку</button>
+            </form>
+        </div>
+    </div>
+    <!-- АДМИН-ПАНЕЛЬ (открывается при нажатии на слово «Защищено» в конце сайта) -->
+    <div class="modal-backdrop" id="adminBackdrop" aria-hidden="true">
+        <div class="modal-window admin-modal">
+            <button type="button" class="modal-close" id="adminClose" aria-label="Закрыть">&times;</button>
+
+            <div id="adminLoginBox">
+                <h3>🔒 Защищённый вход «НейрON»</h3>
+                <p class="form-note">Введите пароль администратора для доступа к SQL-базе и редактированию сайта:</p>
+                <form id="adminLoginForm">
+                    <div class="form-field">
+                        <label for="adminPassInput">Пароль</label>
+                        <input type="password" id="adminPassInput" placeholder="Введите пароль" required>
+                    </div>
+                    <button type="submit" class="btn btn-pill-cyan full-width">Войти</button>
+                </form>
+            </div>
+
+            <div id="adminDashboard" style="display: none;">
+                <div class="admin-top-bar">
+                    <h3>🛡️ Панель управления (SQLite)</h3>
+                    <button type="button" class="btn-small-danger" id="adminLogoutBtn">Выйти</button>
+                </div>
+                <div class="admin-tabs">
+                    <button type="button" class="adm-tab active" data-adm-tab="leads">📋 Заявки</button>
+                    <button type="button" class="adm-tab" data-adm-tab="articles">📰 Статьи</button>
+                    <button type="button" class="adm-tab" data-adm-tab="useful">📁 Полезное</button>
+                    <button type="button" class="adm-tab" data-adm-tab="reviews">⭐ Отзывы</button>
+                    <button type="button" class="adm-tab" data-adm-tab="texts">✏️ Тексты</button>
+                    <button type="button" class="adm-tab" data-adm-tab="images">🖼️ Картинки</button>
+                    <button type="button" class="adm-tab" data-adm-tab="security">🔑 Пароль и БД</button>
+                </div>
+
+                <!-- Вкладка 1: Все заявки в SQL-базе -->
+                <div class="adm-pane active" id="adm-pane-leads">
+                    <p class="form-note">Все отправленные заявки надёжно сохранены в SQL-базе:</p>
+                    <div class="admin-news-list" id="adminLeadsList"></div>
+                </div>
+
+                <!-- Вкладка 2: Статьи (дата + фото/видео сверху + текст + упоминание ВК в конце) -->
+                <div class="adm-pane" id="adm-pane-articles">
+                    <form id="addArticleForm">
+                        <div class="form-field"><label for="artTitleInput">Заголовок статьи</label><input type="text" id="artTitleInput" required></div>
+                        <div class="form-field"><label for="artDateInput">Дата публикации</label><input type="date" id="artDateInput" required></div>
+                        <div class="form-field"><label for="artMediaFile">Фото или видео сверху (JPG, PNG, MP4, WebM)</label><input type="file" id="artMediaFile" accept="image/*,video/mp4,video/webm"></div>
+                        <div class="form-field"><label for="artContentInput">Текст статьи (упоминание группы ВК добавится в конце автоматически)</label><textarea id="artContentInput" rows="4" required></textarea></div>
+                        <button type="submit" class="btn btn-cobalt-cta full-width">Добавить статью</button>
+                    </form>
+                    <div class="admin-news-list" id="adminArticlesList"></div>
+                </div>
+
+                <!-- Вкладка 3: Полезное (дата + фото/видео сверху + текст + несколько файлов + ВК в конце) -->
+                <div class="adm-pane" id="adm-pane-useful">
+                    <form id="addUsefulForm">
+                        <div class="form-field"><label for="usefulTitleInput">Заголовок полезного материала</label><input type="text" id="usefulTitleInput" required></div>
+                        <div class="form-field"><label for="usefulDateInput">Дата публикации</label><input type="date" id="usefulDateInput" required></div>
+                        <div class="form-field"><label for="usefulPreviewFile">Фото или видео сверху (необязательно)</label><input type="file" id="usefulPreviewFile" accept="image/*,video/mp4,video/webm"></div>
+                        <div class="form-field"><label for="usefulDescInput">Текст и описание материала</label><textarea id="usefulDescInput" rows="3" required></textarea></div>
+                        <div class="form-field"><label for="usefulDocFiles">Прикрепить файлы для скачивания (можно выбрать сразу несколько)</label><input type="file" id="usefulDocFiles" multiple></div>
+                        <button type="submit" class="btn btn-pill-cyan full-width">Добавить в «Полезное»</button>
+                    </form>
+                    <div class="admin-news-list" id="adminUsefulList"></div>
+                </div>
+
+                <!-- Вкладка 4: Отзывы -->
+                <div class="adm-pane" id="adm-pane-reviews">
+                    <form id="adminAddReviewForm">
+                        <div class="form-field"><label for="admRevAuthor">Имя родителя и возраст ребёнка</label><input type="text" id="admRevAuthor" required></div>
+                        <div class="form-field"><label for="admRevText">Текст отзыва</label><textarea id="admRevText" rows="3" required></textarea></div>
+                        <div class="form-field"><label for="admRevPhoto">Скриншот из ВК (необязательно)</label><input type="file" id="admRevPhoto" accept="image/*"></div>
+                        <button type="submit" class="btn btn-pill-cyan full-width">Добавить отзыв</button>
+                    </form>
+                    <div class="admin-news-list" id="adminReviewsList"></div>
+                </div>
+
+                <!-- Вкладка 5: Тексты и ссылки мессенджеров -->
+                <div class="adm-pane" id="adm-pane-texts">
+                    <div class="form-field"><label for="textKeySelect">Выберите текстовый блок</label><select id="textKeySelect"></select></div>
+                    <div class="form-field"><label for="textValueInput">Новый текст</label><textarea id="textValueInput" rows="3"></textarea></div>
+                    <button type="button" class="btn btn-pill-cyan full-width" id="saveTextBtn">Сохранить текст</button>
+                    <hr style="margin: 14px 0; border-color: rgba(125,211,252,0.2);">
+                    <div class="form-field"><label for="maxLinkInput">Ссылка на чат в MAX</label><input type="url" id="maxLinkInput" placeholder="https://max.ru..."></div>
+                    <div class="form-field"><label for="tgLinkInput">Ссылка на Telegram</label><input type="url" id="tgLinkInput" placeholder="https://t.me..."></div>
+                    <button type="button" class="btn btn-cobalt-cta full-width" id="saveMessengersBtn">Сохранить ссылки мессенджеров</button>
+                </div>
+
+                <!-- Вкладка 6: Картинки и логотип -->
+                <div class="adm-pane" id="adm-pane-images">
+                    <form id="uploadSiteImageForm">
+                        <div class="form-field">
+                            <label for="imageKeySelect">Какое изображение заменить</label>
+                            <select id="imageKeySelect">
+                                <option value="logo">Логотип сайта (logo.png)</option>
+                                <option value="aboutPhoto1">О нас — Фото 1 (Начало пути)</option>
+                                <option value="aboutPhoto2">О нас — Фото 2 (1 сентября в лицее)</option>
+                                <option value="aboutPhoto3">О нас — Фото 3 (Награждение детей)</option>
+                                <option value="aboutPhoto4">О нас — Фото 4 (Занятие английским)</option>
+                            </select>
+                        </div>
+                        <div class="form-field"><label for="imageUploadFile">Выберите файл изображения</label><input type="file" id="imageUploadFile" accept="image/*" required></div>
+                        <button type="submit" class="btn btn-pill-cyan full-width">Заменить изображение</button>
+                    </form>
+                </div>
+
+                <!-- Вкладка 7: Пароль и экспорт SQL-базы -->
+                <div class="adm-pane" id="adm-pane-security">
+                    <div class="form-field"><label for="newAdminPass">Новый пароль администратора</label><input type="password" id="newAdminPass" placeholder="Минимум 8 символов"></div>
+                    <button type="button" class="btn btn-pill-cyan full-width" id="savePassBtn" style="margin-bottom: 10px;">Обновить пароль</button>
+                    <button type="button" class="btn btn-cobalt-cta full-width" id="exportSqlBtn">Скачать файл SQL-базы (.sqlite)</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="toast" id="toast">Готово!</div>
+    <script src="app.js"></script>
+</body>
+</html>
